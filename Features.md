@@ -1,1 +1,1 @@
-Add screenshots of all different functionality
+Add screenshots/description of all different functionality
