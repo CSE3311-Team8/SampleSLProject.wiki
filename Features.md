@@ -1,0 +1,1 @@
+Add screenshots of all different functionality
