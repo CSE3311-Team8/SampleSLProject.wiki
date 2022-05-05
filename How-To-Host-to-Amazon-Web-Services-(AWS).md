@@ -25,7 +25,7 @@ The page will contain thorough instructions, along with a video, on how to insta
 
 (IMG)
 
-Once Amplify CLI has been configured, open VS Code or your IDE of choice with access to a terminal. Be sure Amplify CLI has been configured. Create a branch from main project or open project from local storage.
+Once Amplify CLI has been configured, open VS Code or your IDE of choice with access to a terminal. Be sure Amplify CLI has been configured. Create a branch from 'new_theme' branch from project repo or open project from local storage.
 
 (IMG)
 
