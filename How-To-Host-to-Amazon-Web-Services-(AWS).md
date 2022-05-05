@@ -116,7 +116,9 @@ We have now successfully hosted a back-end and the front-end for our simulink to
 
 Our front now has an established connection to our API, but our API does is not channeling any information yet. Next, we will use a template provided in the root directory of this project to load the data in our newly created tables in DynamoDB. The tables were automatically created with the schema we provided earlier.
 
-(Info on how to load tables goes here)
+**LOADING TABLES
+
+
 
 
 
