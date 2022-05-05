@@ -2,7 +2,9 @@ To host this project on AWS, we will be using a manual deployment method using a
 https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all 
 
 Once you have created your free tier account, login with root credentials. In this portion of tutorial we create a new user and assign it access keys. In the main AWS Management Console, on the top left corner, click on the Services icon. Select IAM from options menu, if not in options menu, click on search bar and search for IAM. Once in the IAM dashboard, click on Users located in menu on the left side of screen. 
-(IMG)
+![Screenshot 2022-05-05 003025](https://user-images.githubusercontent.com/80980080/166957429-c95dfc32-660b-497d-bed3-7b932bad7f7f.png)
+
+
 
 In Users page, click on the blue button on right side of screen labeled 'Add users'. 
 (IMG)
