@@ -131,7 +131,7 @@ Click on Queries. In the Queries page, you will find an interface to query our t
 (IMG)
 
 ****Load Tables
-
+(Inspect tables in DynamoDB)
 
 
 
