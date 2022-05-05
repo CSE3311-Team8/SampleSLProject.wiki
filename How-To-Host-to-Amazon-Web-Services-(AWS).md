@@ -42,6 +42,8 @@ Open a new terminal in the root of project directory and type 'amplify init' and
 First, you will asked to enter the name of project, in our case it will be SampleSLProject, but it can be named as desired.
 
 Next you'll be asked 'Initialize the project with the above configuration?' choose no.
+![Screenshot 2022-05-05 010642](https://user-images.githubusercontent.com/80980080/166964052-c901c05f-ff60-42a1-bc66-bd099f799dbd.png)
+
 
 Enter name for environment. Any name works, in our case 'test'.
 
@@ -83,65 +85,65 @@ Select 'Blank Schema' from choices in terminal.
 
 You will be asked if you would like to edit schema now. Choose yes.
 
-![Screenshot 2022-05-05 020314](https://user-images.githubusercontent.com/80980080/166962516-a70016ec-0295-4afa-beec-e0f8ccbcb526.png)
-
-
 This will autogenerate a schema.graphql file in a newly created sub directory, 'amplify', in our root directory. It will be in 'amplify/backend/api' directory path. In the github repository for this project, a schema.graphql file will be included with the necessary schema. Copy and paste or replace the file in amplify/backend/api with the given file.
 
-(IMG)
+![Screenshot 2022-05-05 014823](https://user-images.githubusercontent.com/80980080/166964343-28d6f0e2-a8f5-432f-8561-7cecdd4747d8.png)
+
 
 Once the schema has been copied to the schema.graphql file in amplify/backend/api directory path, make sure and save all changes. Next we will add hosting to our app and deploy together with our back end.
 
 Go back to the terminal and type 'amplify add hosting'. Press enter. Select 'Hosting with Amplify Console' from choices in terminal.
-(IMG)
+![Screenshot 2022-05-05 015721](https://user-images.githubusercontent.com/80980080/166964541-fff0e030-f732-4701-b532-b2d4b95a9ba0.png)
 
-Choose 'Manual deployment' from terminal.
- (IMG)
+Choose 'Manual deployment' from terminal and press enter. This begin creating our front-end in the cloud.
+ ![Screenshot 2022-05-05 015925](https://user-images.githubusercontent.com/80980080/166964575-80c94cf0-e51e-42a6-aaa6-d629957e4642.png)
 
-You can now type 'amplify publish' in terminal and press enter. When asked if you'd like to continue, select yes.
-(IMG)
+Once previous steps, you will see the message in picture below. You can now type 'amplify publish' in terminal and press enter. When asked if you'd like to continue, select yes.
+![Screenshot 2022-05-05 015251](https://user-images.githubusercontent.com/80980080/166964799-26a9d890-0062-42ac-89ff-9bde00dedef1.png)
 
 
 Next, you will be asked you want to generate code for your newly created GraphQL API, select yes. Select javascript from choices in terminal.
-(IMG)
 
 Select yes when asked if you'd like to generate GraphQL statements for all queries and mutations.
 
-
 Press enter when asked for the file name pattern of graphql queries, this will select default option.
-
+![Screenshot 2022-05-05 020602](https://user-images.githubusercontent.com/80980080/166965224-12e8e355-30d0-4dcb-82c0-4687dd8d1ad0.png)
 
 
 Our front and back-end are now being created, this might take a few minutes. Once all resources are created in the cloud, you will be given a GraphQL endpoint and GraphQL API KEY in the terminal. Make note of this information as we will need it to complete our 'aws-exports.js' file in the next steps.
-(IMG)
+![Screenshot 2022-05-05 021823](https://user-images.githubusercontent.com/80980080/166965530-d622f9f1-b497-4805-8781-91c71e38041f.png)
 
-An error will occur while building local resources because of the format in the newly created file 'aws-exports.js' in our 'src' directory. In the root directory for this project, there will be a file 'exports.js', copy all the contents from this file and replace the contents of 'aws-exports.js' with it.
-
+An error will occur while building local resources because of the format in the newly created file, 'aws-exports.js', in our 'src' directory. In the root directory for this project, there will be a file 'exports.js', copy all the contents from this file and replace the contents of 'aws-exports.js' with it.
+![image](https://user-images.githubusercontent.com/80980080/166965769-76b6a1f1-3d4d-430a-9b66-c08baa002a0e.png)
 
 
 The new code in 'aws-exports.js' contains the boiler plate for connecting with our new api. Fill the fields for "aws_appsync_graphqlEndpoint" and "aws_appsync_apiKey" with the endpoint and API key you were given after publishing website. Save all changes and return to terminal.
+![image](https://user-images.githubusercontent.com/80980080/166965911-c883b9c0-9a4a-4d23-8168-c069adb8a087.png)
+
 
 In terminal type 'amplify publish' and press enter. This will finish creating all of resources locally and in the cloud. A graphql directory will be created with template queries for us to use.
-(IMG)
+![image](https://user-images.githubusercontent.com/80980080/166966198-7025e493-51a4-4ff5-997e-d7eee3a91143.png)
 
 We have now successfully hosted a back-end and the front-end for our simulink tool. Follow the link in terminal to view the newly hosted site in web browser. 
-(IMG)
+![Screenshot 2022-05-05 024106](https://user-images.githubusercontent.com/80980080/166966357-9edbf823-7daa-4ec2-a2e6-2cc81bfe505f.png)
 
 Our front now has an established connection to our API, but our API does is not channeling any information yet. Next, we will use a template provided in the root directory of this project to load the data in our newly created tables in DynamoDB. The tables were automatically created with the schema we provided earlier.
 
 ****Inspect API 
 
-To inspect our newly created API, go the AWS Management Console, click Services tab on top left corner of screen, look for and click on App Sync. Here, you will be able to see the API, in our case it will be named 'sampleslproject-test'. (IMG)
+To inspect our newly created API, go the AWS Management Console, click Services tab on top left corner of screen, look for and click on App Sync. Here, you will be able to see the API, in our case it will be named 'sampleslproject-test'.
+![Screenshot 2022-05-05 085733](https://user-images.githubusercontent.com/80980080/166966490-529c5615-a190-4e49-b7be-c79912695f47.png)
+
 
 Click on the new API, on the menu on left side of screen, there will be three options which we will inspect.
 First, click on schema. In this page you will be able to see the schema we created earlier with our schema.graphql file.
-(IMG)
+![Screenshot 2022-05-05 090451](https://user-images.githubusercontent.com/80980080/166966530-c8112813-0f0f-4020-9723-3d7cbabb24f8.png)
 
 Click on Data Sources. In the Data Sources, you will find that there are 4 tables, GitHubProjectTable, GitHubModelsTable, MATCProjectTables, and MATCModelsTabl. These tables were created in DynamoDB and linked as our API data sources by App Sync. 
-(IMG)
+![Screenshot 2022-05-05 090705](https://user-images.githubusercontent.com/80980080/166966575-766cb1af-c359-4516-8fa1-2e4e67cb2698.png)
 
 Click on Queries. In the Queries page, you will find an interface to query our tables directly from the browser. This is where we will be testing that our tables were loaded correctly and that we can run queries against them.
-(IMG)
+![Screenshot 2022-05-05 091131](https://user-images.githubusercontent.com/80980080/166966593-ea6e5645-b8bf-40e6-8fcd-5564871c0edb.png)
 
 ****Load Tables
 (Inspect tables in DynamoDB)
