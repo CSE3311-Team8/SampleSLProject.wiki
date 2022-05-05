@@ -117,6 +117,24 @@ We have now successfully hosted a back-end and the front-end for our simulink to
 Our front now has an established connection to our API, but our API does is not channeling any information yet. Next, we will use a template provided in the root directory of this project to load the data in our newly created tables in DynamoDB. The tables were automatically created with the schema we provided earlier.
 
 **LOADING TABLES
+To inspect our newly created API, go the AWS Management Console, click Services tab on top left corner of screen, look for and click on App Sync. Here, you will be able to see the API, in our case it will be named 'sampleslproject-test'. (IMG)
+
+Click on the new API, on the menu on left side of screen, there will be three options which we will inspect.
+First, click on schema. In this page you will be able to see the schema we created earlier with our schema.graphql file.
+(IMG)
+
+Click on Data Sources. In the Data Sources, you will find that there are 4 tables, GitHubProjectTable, GitHubModelsTable, MATCProjectTables, and MATCModelsTabl. These tables were created in DynamoDB and linked as our API data sources by App Sync. 
+(IMG)
+
+Click on Queries. In the Queries page, you will find an interface to query our tables directly from the browser. This is where we will be testing that our tables were loaded correctly and that we can run queries against them.
+(IMG)
+
+
+
+
+
+
+
 
 
 
