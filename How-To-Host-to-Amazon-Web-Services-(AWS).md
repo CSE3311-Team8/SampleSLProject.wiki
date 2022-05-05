@@ -83,6 +83,7 @@ Select 'Blank Schema' from choices in terminal.
 
 You will be asked if you would like to edit schema now. Choose yes.
 
+![Screenshot 2022-05-05 020314](https://user-images.githubusercontent.com/80980080/166962516-a70016ec-0295-4afa-beec-e0f8ccbcb526.png)
 
 
 This will autogenerate a schema.graphql file in a newly created sub directory, 'amplify', in our root directory. It will be in 'amplify/backend/api' directory path. In the github repository for this project, a schema.graphql file will be included with the necessary schema. Copy and paste or replace the file in amplify/backend/api with the given file.
