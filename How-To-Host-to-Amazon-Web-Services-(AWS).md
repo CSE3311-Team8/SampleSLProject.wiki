@@ -30,56 +30,60 @@ You will be taken to a screen that indicates success in user creation along with
 
 Next, install and configure Amplify CLI using this link: https://docs.amplify.aws/cli/start/install/#option-2-follow-the-instructions 
 The page will contain thorough instructions, along with a video, on how to install and configure Amplify CLI for usage in a terminal through our front-end project. 
-
-(IMG)
+![image](https://user-images.githubusercontent.com/80980080/166960315-c6ac83e0-a52c-47a2-a0fb-290e3b740a54.png)
 
 Once Amplify CLI has been configured, open VS Code or your IDE of choice with access to a terminal. Be sure Amplify CLI has been configured. Create a branch from 'new_theme' branch from project repo or open project from local storage.
 
-(IMG)
 
 Open a new terminal in the root of project directory and type 'amplify init' and press enter, follow prompts on terminal. This will initialize the environment and back-end for our simulink-tool. This will also create the necessary roles for our app to authenticate.
+![Screenshot 2022-05-05 003527](https://user-images.githubusercontent.com/80980080/166960636-1a9e00d5-cdc8-4a9a-8daa-dbb22092ffc4.png)
+
 
 First, you will asked to enter the name of project, in our case it will be SampleSLProject, but it can be named as desired.
 
 Next you'll be asked 'Initialize the project with the above configuration?' choose no.
 
-Next enter name for environment. Any name works, in our case 'test'.
+Enter name for environment. Any name works, in our case 'test'.
 
-Next choose VS Code from IDE options, or IDE of choice.
+Choose VS Code from IDE options, or IDE of choice.
 
-Next, select JavaScript for the type of app you're building.
+Select JavaScript for the type of app you're building.
 
-Next, choose react for the framework.
+Choose react for the framework.
 
-Next, choose 'src' for source directory path.
+Choose 'src' for source directory path.
 
-Next, chose 'build' for distribution directory path.
+Select 'build' for distribution directory path.
 
-Next, choose 'npm.cmd run-script build' for build command.
+Select 'npm.cmd run-script build' for build command.
 
-Next, choose 'npm.cmd run-script start' for start command.
+Select 'npm.cmd run-script start' for start command.
 
-Lastly, select AWS profile as method of authentication. If this method were to fail, the option also given to authenticate with keys created earlier with new user.
+Select AWS profile as method of authentication. If this method were to fail, the option also given to authenticate with keys created earlier with new user.
 
 Choose 'default' for the profile you'd like to use. Here, profile name might be different depending on configuration but available profiles will available to select from.
 
-(IMG)
+![Screenshot 2022-05-05 011840](https://user-images.githubusercontent.com/80980080/166960836-6b1e91d1-9f9c-4a61-ba4a-c7a92782b2ca.png)
 
 
 Initialization might take a few minutes. Once successful, the terminal should display a success message similar to the following.
-(IMG)
+![Screenshot 2022-05-05 012550](https://user-images.githubusercontent.com/80980080/166961548-968948d3-9dce-471a-97d6-4b45e39c2577.png)
 
 In the same terminal, type 'amplify add api' to initialize an API for our project. Select GraphQL from the choices on terminal.
+
 
 The name of api to be created will be displayed, along with authorization mode which should be 'API key'. API key will be valid for 7 days only by default that that setting can be changed later in AWS Management Console. 
 
 Select 'Continue' in terminal.
 
+![Screenshot 2022-05-05 013436](https://user-images.githubusercontent.com/80980080/166961659-3c3ff669-0d4d-4625-86a2-9b1a01e0d85c.png)
+
+
 Select 'Blank Schema' from choices in terminal.
 
 You will be asked if you would like to edit schema now. Choose yes.
 
-(IMG)
+
 
 This will autogenerate a schema.graphql file in a newly created sub directory, 'amplify', in our root directory. It will be in 'amplify/backend/api' directory path. In the github repository for this project, a schema.graphql file will be included with the necessary schema. Copy and paste or replace the file in amplify/backend/api with the given file.
 
