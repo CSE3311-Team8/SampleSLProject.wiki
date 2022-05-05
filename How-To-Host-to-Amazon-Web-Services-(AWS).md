@@ -24,7 +24,7 @@ Once Amplify CLI has been configured, open VS Code or your IDE of choice with ac
 
 (IMG)
 
-Open a new terminal in the root of project directory and type 'amplify init' and press enter and follow prompts on terminal. This will initialize the environment and back-end for our simulink-tool. This will also create the necessary roles for our app to authenticate.
+Open a new terminal in the root of project directory and type 'amplify init' and press enter, follow prompts on terminal. This will initialize the environment and back-end for our simulink-tool. This will also create the necessary roles for our app to authenticate.
 
 First, you will asked to enter the name of project, in our case it will be SampleSLProject, but it can be named as desired.
 
