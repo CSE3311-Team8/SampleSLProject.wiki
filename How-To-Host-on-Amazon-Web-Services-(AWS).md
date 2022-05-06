@@ -39,7 +39,7 @@ Open a new terminal in the root of project directory and type 'amplify init' and
 ![Screenshot 2022-05-05 003527](https://user-images.githubusercontent.com/80980080/166960636-1a9e00d5-cdc8-4a9a-8daa-dbb22092ffc4.png)
 
 
-First, you will asked to enter the name of project, in our case it will be SampleSLProject, but it can be named as desired.
+First, you will be asked to enter the name of project, in our case it will be SampleSLProject, but it can be named as desired.
 
 Next you'll be asked 'Initialize the project with the above configuration?' choose no.
 ![Screenshot 2022-05-05 010642](https://user-images.githubusercontent.com/80980080/166964052-c901c05f-ff60-42a1-bc66-bd099f799dbd.png)
@@ -98,11 +98,13 @@ Go back to the terminal and type 'amplify add hosting'. Press enter. Select 'Hos
 Choose 'Manual deployment' from terminal and press enter. This begin creating our front-end in the cloud.
  ![Screenshot 2022-05-05 015925](https://user-images.githubusercontent.com/80980080/166964575-80c94cf0-e51e-42a6-aaa6-d629957e4642.png)
 
-Once previous steps, you will see the message in picture below. You can now type 'amplify publish' in terminal and press enter. When asked if you'd like to continue, select yes.
+Once previous steps complete, you will see the message in picture below. You can now type 'amplify publish' in terminal and press enter. When asked if you'd like to continue, select yes.
 ![Screenshot 2022-05-05 015251](https://user-images.githubusercontent.com/80980080/166964799-26a9d890-0062-42ac-89ff-9bde00dedef1.png)
 
 
-Next, you will be asked you want to generate code for your newly created GraphQL API, select yes. Select javascript from choices in terminal.
+Next, you will be asked if you want to generate code for your newly created GraphQL API, select yes. 
+
+Select javascript from choices in terminal.
 
 Select yes when asked if you'd like to generate GraphQL statements for all queries and mutations.
 
@@ -133,7 +135,7 @@ We have now successfully hosted a back-end and the front-end for our simulink to
  
 ![Screenshot 2022-05-05 024106](https://user-images.githubusercontent.com/80980080/166966357-9edbf823-7daa-4ec2-a2e6-2cc81bfe505f.png)
 
-Our front now has an established connection to our API, but our API does is not channeling any information yet. Next, we will use a template provided in the root directory of this project to load the data in our newly created tables in DynamoDB. The tables were automatically created with the schema we provided earlier.
+Our front-end now has an established connection to our API, but our API is not channeling any data yet. Next, we will use a template provided in the root directory of this project to load the data in our newly created tables in DynamoDB. The tables were automatically created with the schema we provided earlier.
 
 ****Inspect API 
 
