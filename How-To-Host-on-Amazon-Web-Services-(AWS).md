@@ -197,7 +197,7 @@ Our file structure in VS Code should look like this for the path in our table lo
 ![image](https://user-images.githubusercontent.com/80980080/167176746-75f9a224-b7b5-43aa-95b8-2c7c0ce1871d.png)
 
 
-/////////////////////////////////////////////////////////////////////////////////////////////////////////
+
 Open LoadGitHubTables.js in VS Code editor so we can review the contents on the file.
 
 In the config portion of file, fill in your keys information from the user we created earlier in this wiki page. If you plan on uploading this project to a repository, _****be sure to delete your keys and the add 'LoadTables' directory to the .gitignore file.****_
@@ -206,8 +206,9 @@ In the config portion of file, fill in your keys information from the user we cr
 ![image](https://user-images.githubusercontent.com/80980080/167163911-a15389b8-ebc8-4d88-b285-de59601ef130.png)
 
  
+In the section for table specifics, make sure the name of the table you are loading to matches name that is DynamoDB or this process will not work correctly.
 
-
+![image](https://user-images.githubusercontent.com/80980080/167178065-91d89747-9e5d-41c2-89da-97ccb28588dd.png)
 
 
 
