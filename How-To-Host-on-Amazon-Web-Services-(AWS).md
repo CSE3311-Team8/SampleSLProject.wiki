@@ -1,5 +1,5 @@
 To host this project on AWS, we will be using a manual deployment method using a terminal in VS Code. To begin, click the following link and start an AWS free tier account. 
-https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all 
+[AWS free tier account sign-up](https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all )
 
 Once you have created your free tier account, login with root credentials. In this portion of tutorial we create a new user and assign it access keys. In the main AWS Management Console, on the top left corner, click on the Services icon. Select IAM from options menu, if not in options menu, click on search bar and search for IAM. Once in the IAM dashboard, click on Users located in menu on the left side of screen. 
 ![Screenshot 2022-05-05 003025](https://user-images.githubusercontent.com/80980080/166957851-eb78aa6b-94fe-447a-91b6-920d9515e63e.png)
@@ -239,12 +239,31 @@ If you encounter errors while loading tables. Make sure the path to 'data' direc
 
 **Test Query
 
+After the four tables we will be using have been loaded successfully, return to 'AppSyc' in the 'AWS Management Console'.
+
+Select our 'sampleslproject-test' API then select 'Queries' from menu on left-side of screen. 
+
+Here we will run test queries against our tables in DynamoDB.
+
+![image](https://user-images.githubusercontent.com/80980080/167196744-05ad9d06-8075-48a3-804b-9964ccf9bad3.png)
+
+Create a test query by clicking drop-down tab for 'listGitHubProjest' in the 'MyQuery' section of screen. Click on 'filter' , check 'contains:' and type "Arduino" between red quotation marks.
+
+![image](https://user-images.githubusercontent.com/80980080/167197872-6ea3becc-1c3e-4aa1-9ae8-ec503025b105.png)
+
+Scroll down until you find drop-down tab for 'item' and check 'Description' and 'owner_name'. This part of the query tells AppSync what information we want to our DynamoDB table to return. Alternatively, you can type the query as it appears in the image and yield the same result.
+
+![image](https://user-images.githubusercontent.com/80980080/167198384-3e678d77-d069-4fe3-b583-36d34021fac9.png)
 
 
+Click the orange button in console to submit query and close explorer to better view results.
+ 
+![image](https://user-images.githubusercontent.com/80980080/167199029-49287b9b-a9da-459b-a46b-3319f1946ef9.png)
 
 
+The results will be displayed on the right-side of screen. We have now successfully completed our back-end set-up! 
 
-
+![image](https://user-images.githubusercontent.com/80980080/167199301-87bd9b51-8ad2-4077-9a8c-7b1e2e9d1ebe.png)
 
 
 
