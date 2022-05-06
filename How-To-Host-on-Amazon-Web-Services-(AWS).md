@@ -85,9 +85,9 @@ Select 'Blank Schema' from choices in terminal.
 
 You will be asked if you would like to edit schema now. Choose yes.
 
-This will autogenerate a schema.graphql file in a newly created sub directory, 'amplify', in our root directory. It will be in 'amplify/backend/api' directory path. In the github repository for this project, a schema.graphql file will be included with the necessary schema. Copy and paste or replace the file in amplify/backend/api with the given file.
+This will autogenerate a schema.graphql file in a newly created sub directory, 'amplify', in our root directory. It will be in 'amplify/backend/api' directory path. In the github repository for this project, there will be folder named 'templates' it will contain a file schema.graphql with the necessary schema for our tables. Copy and paste or replace the file in amplify/backend/api with the given file.
 
-![Screenshot 2022-05-05 014823](https://user-images.githubusercontent.com/80980080/166964343-28d6f0e2-a8f5-432f-8561-7cecdd4747d8.png)
+![image](https://user-images.githubusercontent.com/80980080/167148813-0b5953e6-2da9-42a3-bb9c-4fa8c0819b67.png)
 
 
 Once the schema has been copied to the schema.graphql file in amplify/backend/api directory path, make sure and save all changes. Next we will add hosting to our app and deploy together with our back end.
