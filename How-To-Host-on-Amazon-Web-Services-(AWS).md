@@ -8,8 +8,6 @@ Once you have created your free tier account, login with root credentials. In th
 
 
 
-
-
 In Users page, click on the blue button on right side of screen labeled 'Add users'. 
 ![image](https://user-images.githubusercontent.com/80980080/166958020-f12aea24-f07c-4049-90fe-e3e2c67cc2aa.png)
 
@@ -114,6 +112,7 @@ Our front and back-end are now being created, this might take a few minutes. Onc
 ![Screenshot 2022-05-05 021823](https://user-images.githubusercontent.com/80980080/166965530-d622f9f1-b497-4805-8781-91c71e38041f.png)
 
 An error will occur while building local resources because of the format in the newly created file, 'aws-exports.js', in our 'src' directory. In the root directory for this project, there will be a file 'exports.js' inside the  directory 'templates', copy all the contents from this file and replace the contents of 'aws-exports.js' with it.
+
 ![image](https://user-images.githubusercontent.com/80980080/167149607-3765a909-9b0f-4122-af4b-7fa5f954bc7f.png)
 
 
