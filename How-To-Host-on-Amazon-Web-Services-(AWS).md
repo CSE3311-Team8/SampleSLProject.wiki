@@ -281,8 +281,7 @@ Type 'Arduino' in the search-bar and click 'SEARCH' to run a search against both
 
 ![image](https://user-images.githubusercontent.com/80980080/167201936-82d3563b-edbb-4b15-90d6-dd30ca90bbd9.png)
 
-
-
+We have now completed the front-end and back-end set-up for this project!
 
 
 
