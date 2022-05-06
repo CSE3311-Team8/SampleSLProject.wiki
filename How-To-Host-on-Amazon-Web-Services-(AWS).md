@@ -208,19 +208,36 @@ In the config portion of file, fill in your keys information from the user we cr
  
 In the section for table specifics, make sure the name of the table you are loading to matches name that is DynamoDB or this process will not work correctly.
 
-![image](https://user-images.githubusercontent.com/80980080/167178065-91d89747-9e5d-41c2-89da-97ccb28588dd.png)
+![image](https://user-images.githubusercontent.com/80980080/167193312-cda3a888-9cae-498f-ac00-495599e22b5a.png)
+
 
 
 Make sure every file in the 'LoadTables' directory has the correct table name and path.
 
-![image](https://user-images.githubusercontent.com/80980080/167180493-06630f90-04bd-460e-bc01-14e38f59149e.png)
-
-![image](https://user-images.githubusercontent.com/80980080/167180591-90d17298-d168-4c45-8813-360b8103e5ba.png)
-
-![image](https://user-images.githubusercontent.com/80980080/167180662-c04e6d36-9b0e-450c-9ad7-23bb36c088ad.png)
+![image](https://user-images.githubusercontent.com/80980080/167193398-b91ddbd2-dac7-4dff-970f-deae78d1c806.png)
+![image](https://user-images.githubusercontent.com/80980080/167193473-ced734e0-4068-4e36-b401-12598b76310b.png)
+![image](https://user-images.githubusercontent.com/80980080/167193538-0b7cc3de-c1e4-406f-82ef-b8ac8208b7fa.png)
 
 
+***Table Loading
 
+We are now ready to load the tables in DynamoDB with dataset we obtained from [SLNET](https://zenodo.org/record/5259648#.YnVFZ9rMJD8).
+The process of launching every loader will be the same, we will only cover the process for loading the GitHub_Projects table. Repeat the same process for all the loaders in the  'LoadTables' directory.
+
+Open up a terminal in VS Code and cd to 'LoadTables' directory.
+![image](https://user-images.githubusercontent.com/80980080/167181992-7718de1c-3e0c-4d2c-b079-f630f94a8ecc.png)
+
+In the terminal type 'node LoadGitHubTables.js' and press enter. This will begin extracting data from our '../data/GitHub_Projects.JSON' file and uploading it to our DynamoDB table in the cloud.
+
+![image](https://user-images.githubusercontent.com/80980080/167192635-8009dc33-af3d-484d-a312-0aa68c663e3b.png)
+
+Once loader is done executing, it will return to the terminal. Repeat the process above for every file in 'LoadTables' directory.
+
+![image](https://user-images.githubusercontent.com/80980080/167193993-96d8ab54-d469-454d-a402-c9d8f53b30c6.png)
+
+If you encounter errors while loading tables. Make sure the path to 'data' directory in local storage is correct and that names of tables match what is in DynamoDB. 
+
+**Test Query
 
 
 
