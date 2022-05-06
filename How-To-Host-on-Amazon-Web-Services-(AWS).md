@@ -117,13 +117,16 @@ An error will occur while building local resources because of the format in the 
 
 
 The new code in 'aws-exports.js' contains the boiler plate for connecting with our new api. Fill the fields for "aws_appsync_graphqlEndpoint" and "aws_appsync_apiKey" with the endpoint and API key you were given after publishing website. Save all changes and return to terminal.
+
 ![image](https://user-images.githubusercontent.com/80980080/166965911-c883b9c0-9a4a-4d23-8168-c069adb8a087.png)
 
 
 In terminal type 'amplify publish' and press enter. This will finish creating all of resources locally and in the cloud. A graphql directory will be created with template queries for us to use.
+
 ![image](https://user-images.githubusercontent.com/80980080/166966198-7025e493-51a4-4ff5-997e-d7eee3a91143.png)
 
-We have now successfully hosted a back-end and the front-end for our simulink tool. Follow the link in terminal to view the newly hosted site in web browser. 
+We have now successfully hosted a back-end and the front-end for our simulink tool. Follow the link in terminal to view the newly hosted site in web browser.
+ 
 ![Screenshot 2022-05-05 024106](https://user-images.githubusercontent.com/80980080/166966357-9edbf823-7daa-4ec2-a2e6-2cc81bfe505f.png)
 
 Our front now has an established connection to our API, but our API does is not channeling any information yet. Next, we will use a template provided in the root directory of this project to load the data in our newly created tables in DynamoDB. The tables were automatically created with the schema we provided earlier.
@@ -131,14 +134,17 @@ Our front now has an established connection to our API, but our API does is not 
 ****Inspect API 
 
 To inspect our newly created API, go the AWS Management Console, click Services tab on top left corner of screen, look for and click on App Sync. Here, you will be able to see the API, in our case it will be named 'sampleslproject-test'.
+
 ![Screenshot 2022-05-05 085733](https://user-images.githubusercontent.com/80980080/166966490-529c5615-a190-4e49-b7be-c79912695f47.png)
 
 
 Click on the new API, on the menu on left side of screen, there will be three options which we will inspect.
 First, click on schema. In this page you will be able to see the schema we created earlier with our schema.graphql file.
+
 ![Screenshot 2022-05-05 090451](https://user-images.githubusercontent.com/80980080/166966530-c8112813-0f0f-4020-9723-3d7cbabb24f8.png)
 
 Click on Data Sources. In the Data Sources, you will find that there are 4 tables, GitHubProjectTable, GitHubModelsTable, MATCProjectTables, and MATCModelsTabl. These tables were created in DynamoDB and linked as our API data sources by App Sync. 
+
 ![Screenshot 2022-05-05 090705](https://user-images.githubusercontent.com/80980080/166966575-766cb1af-c359-4516-8fa1-2e4e67cb2698.png)
 
 Click on Queries. In the Queries page, you will find an interface to query our tables directly from the browser. This is where we will be testing that our tables were loaded correctly and that we can run queries against them.
