@@ -1,3 +1,5 @@
+**Before starting this hosting tutorial, complete the steps in the Installation portion of this wiki page. Make sure front-end runs successfully on your machine and browser before continuing. **
+
 To host this project on AWS, we will be using a manual deployment method using a terminal in VS Code. To begin, click the following link and start an AWS free tier account. 
 [AWS free tier account sign-up](https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all )
 
@@ -264,6 +266,22 @@ Click the orange button in console to submit query and close explorer to better 
 The results will be displayed on the right-side of screen. We have now successfully completed our back-end set-up! 
 
 ![image](https://user-images.githubusercontent.com/80980080/167199301-87bd9b51-8ad2-4077-9a8c-7b1e2e9d1ebe.png)
+
+
+**Test with Simulink Search
+We can finally run our project and test that it works. Open a new terminal, make sure you are in the root directory for our project and type 'npm start', press enter. This will run our 'Simulink Search' project in a new browser tab.
+
+![image](https://user-images.githubusercontent.com/80980080/167200958-736de74d-5abb-4dc7-bb1c-72ed97a25dce.png)
+
+Our app should look similar this in the browser.
+
+![image](https://user-images.githubusercontent.com/80980080/167201303-bc982df0-5ab8-472e-bd24-991f34ada8b4.png)
+
+Type 'Arduino' in the search-bar and click 'SEARCH' to run a search against both tables we have created in DynamoDB. Your results should be similar to the following, they may differ if you chose to use the smaller dataset available in [SLNET](https://zenodo.org/record/5259648#.YnVFZ9rMJD8).
+
+![image](https://user-images.githubusercontent.com/80980080/167201936-82d3563b-edbb-4b15-90d6-dd30ca90bbd9.png)
+
+
 
 
 
