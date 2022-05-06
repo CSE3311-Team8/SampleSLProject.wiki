@@ -105,7 +105,9 @@ Next, you will be asked you want to generate code for your newly created GraphQL
 Select yes when asked if you'd like to generate GraphQL statements for all queries and mutations.
 
 Press enter when asked for the file name pattern of graphql queries, this will select default option.
-![Screenshot 2022-05-05 020602](https://user-images.githubusercontent.com/80980080/166965224-12e8e355-30d0-4dcb-82c0-4687dd8d1ad0.png)
+
+![Screenshot 2022-05-05 020602](https://user-images.githubusercontent.com/80980080/167152470-3bc4298e-12ed-4735-ade5-081140fad80d.png)
+
 
 
 Our front and back-end are now being created, this might take a few minutes. Once all resources are created in the cloud, you will be given a GraphQL endpoint and GraphQL API KEY in the terminal. Make note of this information as we will need it to complete our 'aws-exports.js' file in the next steps.
