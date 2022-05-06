@@ -155,6 +155,16 @@ Click on Queries. In the Queries page, you will find an interface to query our t
 ****Load Tables
 (Inspect tables in DynamoDB)
 
+The tables we will be using to query information against have been created but are currently empty. Head back to the 'Services' tab on the top-left side of AWS Management Console, search for and click on DynamoDB. DynamoDB screen should look similar to this.
+
+![image](https://user-images.githubusercontent.com/80980080/167158097-90409ea8-485a-4882-a38f-a08ccc8a09eb.png)
+
+On the left side of the screen, click on Tables. The tables that were created for this project are listed here, we will need their names as they appear in this console.
+
+![image](https://user-images.githubusercontent.com/80980080/167159550-1f09958e-2dd9-491c-b67b-9641e40f34e5.png)
+
+
+
 
 
 
