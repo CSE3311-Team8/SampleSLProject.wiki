@@ -113,8 +113,8 @@ Press enter when asked for the file name pattern of graphql queries, this will s
 Our front and back-end are now being created, this might take a few minutes. Once all resources are created in the cloud, you will be given a GraphQL endpoint and GraphQL API KEY in the terminal. Make note of this information as we will need it to complete our 'aws-exports.js' file in the next steps.
 ![Screenshot 2022-05-05 021823](https://user-images.githubusercontent.com/80980080/166965530-d622f9f1-b497-4805-8781-91c71e38041f.png)
 
-An error will occur while building local resources because of the format in the newly created file, 'aws-exports.js', in our 'src' directory. In the root directory for this project, there will be a file 'exports.js', copy all the contents from this file and replace the contents of 'aws-exports.js' with it.
-![image](https://user-images.githubusercontent.com/80980080/166965769-76b6a1f1-3d4d-430a-9b66-c08baa002a0e.png)
+An error will occur while building local resources because of the format in the newly created file, 'aws-exports.js', in our 'src' directory. In the root directory for this project, there will be a file 'exports.js' inside the  directory 'templates', copy all the contents from this file and replace the contents of 'aws-exports.js' with it.
+![image](https://user-images.githubusercontent.com/80980080/167149308-28240ead-37bf-4251-91e6-31f63898726d.png)
 
 
 The new code in 'aws-exports.js' contains the boiler plate for connecting with our new api. Fill the fields for "aws_appsync_graphqlEndpoint" and "aws_appsync_apiKey" with the endpoint and API key you were given after publishing website. Save all changes and return to terminal.
