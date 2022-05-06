@@ -211,6 +211,14 @@ In the section for table specifics, make sure the name of the table you are load
 ![image](https://user-images.githubusercontent.com/80980080/167178065-91d89747-9e5d-41c2-89da-97ccb28588dd.png)
 
 
+Make sure every file in the 'LoadTables' directory has the correct table name and path.
+
+![image](https://user-images.githubusercontent.com/80980080/167180493-06630f90-04bd-460e-bc01-14e38f59149e.png)
+
+![image](https://user-images.githubusercontent.com/80980080/167180591-90d17298-d168-4c45-8813-360b8103e5ba.png)
+
+![image](https://user-images.githubusercontent.com/80980080/167180662-c04e6d36-9b0e-450c-9ad7-23bb36c088ad.png)
+
 
 
 
