@@ -171,7 +171,7 @@ Back in VS Code. In the root directory for this project there will be subdirecto
 
 
 
-We also need to gather the dataset we will be using to load the tables with. Go to [SLNET](https://zenodo.org/record/5259648#.YnVFZ9rMJD8) and download one of the following zip. Notice the difference in file size, this project user the larger of the two but you may choose to start with a smaller set of data. 
+We also need to gather the dataset we will be using to load the tables with. Go to [SLNET](https://zenodo.org/record/5259648#.YnVFZ9rMJD8) and download one of the following zip. Notice the difference in file size, this project uses the larger of the two but you may choose to start with a smaller set of data. 
 
 ![image](https://user-images.githubusercontent.com/80980080/167170041-50f3e0f6-72d9-4f4c-b7cf-85b7eebadc0a.png)
 
