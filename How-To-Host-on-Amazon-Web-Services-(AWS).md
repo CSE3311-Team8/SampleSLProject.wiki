@@ -164,8 +164,48 @@ On the left side of the screen, click on Tables. The tables that were created fo
 ![image](https://user-images.githubusercontent.com/80980080/167159550-1f09958e-2dd9-491c-b67b-9641e40f34e5.png)
 
 
+Back in VS Code. In the root directory for this project there will be subdirectory named 'LoadTables'. It will contain the templates necessary for loading the tables that were created in DynamoDB.
 
 
+![image](https://user-images.githubusercontent.com/80980080/167162675-00c8a5c9-132a-4add-967b-a69667823d1e.png)
+
+
+
+We also need to gather the dataset we will be using to load the tables with. Go to [SLNET](https://zenodo.org/record/5259648#.YnVFZ9rMJD8) and download one of the following zip. Notice the difference in file size, this project user the larger of the two but you may choose to start with a smaller set of data. 
+
+![image](https://user-images.githubusercontent.com/80980080/167170041-50f3e0f6-72d9-4f4c-b7cf-85b7eebadc0a.png)
+
+Go back to VS Code and the root directory for your project create a directory named 'data'. We will be storing the JSON files from next step in this 'data' directory.
+
+
+For this portion of instructions, we will also need [DB Browser for SQLite](https://sqlitebrowser.org/), a free, easily configurable sqlite  database browser. 
+
+
+Open DB Browser for SQlite and cick on 'Open Database'. Open the slnet_v1.sqlite file located in the dataset we downloaded from [SLNET](https://zenodo.org/record/5259648#.YnVFZ9rMJD8).  
+
+![image](https://user-images.githubusercontent.com/80980080/167175891-03c87e88-4a38-45d9-bafe-4e081fd23c99.png)
+You will be able to see the schema and the tables we will be using.
+
+![image](https://user-images.githubusercontent.com/80980080/167176043-d8c9a30a-7b9c-48fb-99ef-702c779fa4c5.png)
+
+Export the following tables to the 'data' folder we created in VS Code, make sure they are in JSON format. MATC_Projects, MATC_Models, GitHub_Projects, GitHub_Models.
+
+![image](https://user-images.githubusercontent.com/80980080/167176266-b53b9921-b422-44f3-9bbb-35028bd0811c.png)
+
+Our file structure in VS Code should look like this for the path in our table loaders to resolve properly.
+
+![image](https://user-images.githubusercontent.com/80980080/167176746-75f9a224-b7b5-43aa-95b8-2c7c0ce1871d.png)
+
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////
+Open LoadGitHubTables.js in VS Code editor so we can review the contents on the file.
+
+In the config portion of file, fill in your keys information from the user we created earlier in this wiki page. If you plan on uploading this project to a repository, _****be sure to delete your keys and the add 'LoadTables' directory to the .gitignore file.****_
+
+
+![image](https://user-images.githubusercontent.com/80980080/167163911-a15389b8-ebc8-4d88-b285-de59601ef130.png)
+
+ 
 
 
 
