@@ -1,5 +1,13 @@
 **Before starting this hosting tutorial, complete the steps in the Installation portion of this wiki page. Make sure front-end runs successfully on your machine and browser before continuing. **
 
+In these instructions, we will:
+* Create a free tier AWS account
+* Create a new user and assign keys to that account
+* Set-up Amplify CLI 
+*Initialize and publish front-end and back-end for this project
+*Load data into our database
+*Test working project
+
 To host this project on AWS, we will be using a manual deployment method using a terminal in VS Code. To begin, click the following link and start an AWS free tier account. 
 [AWS free tier account sign-up](https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all )
 
