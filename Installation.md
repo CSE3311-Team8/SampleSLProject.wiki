@@ -22,6 +22,7 @@ On bottom right-side of scree, click 'Open' to open the cloned folder in VS Code
 ![image](https://user-images.githubusercontent.com/80980080/167757662-8798e731-f825-4546-9301-4a684a9b8e07.png)
 
 The files for this project should now be available for editing.
+
 ![image](https://user-images.githubusercontent.com/80980080/167758135-e0bb79ef-b04e-48d2-b6fe-933786b98a27.png)
 
 Click on the file 'package.json'. This file contains the dependencies necessary for this project to execute properly. To install these dependencies, open a new terminal in VS Code. Make sure you are in the root directory for the project.
