@@ -34,7 +34,7 @@ Once dependencies are done installing, a subdirectory named 'node_modules' will 
 ![image](https://user-images.githubusercontent.com/80980080/167759138-8b0584b7-1456-4491-88ce-62b2f0ee20c8.png)
 
 
-Note that the following two lines, 'import awsExports from './aws-exports';' and 'Amplify.configure(awsExports);', will be commented out in both **app.js** and **index.js** files. This is so that the project launches in the browser without issues when there is no back-end for the project. When a back-end is created using the [hosting instructions](https://github.com/CSE3311-Team8/SampleSLProject/wiki/How-To-Host-on-Amazon-Web-Services-(AWS)) in this wiki, a file 'aws_exports.js' is auto generated and you will be instructed on when to uncomment these lines on code.
+Note that the following two lines, 'import awsExports from './aws-exports';' and 'Amplify.configure(awsExports);', will be commented out in both **app.js** and **index.js** files. This is so that the project launches in the browser without issues when there is no back-end. When a back-end is created using the [hosting instructions](https://github.com/CSE3311-Team8/SampleSLProject/wiki/How-To-Host-on-Amazon-Web-Services-(AWS)) in this wiki, a file 'aws_exports.js' is auto generated and you will be instructed on when to uncomment these lines of code.
 
 ![image](https://user-images.githubusercontent.com/80980080/167770613-9f6f4fc8-db61-458c-b249-b1d472c34f42.png)
 
