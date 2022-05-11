@@ -134,7 +134,7 @@ The new code in 'aws-exports.js' contains the boiler plate for connecting with o
 
 ![image](https://user-images.githubusercontent.com/80980080/166965911-c883b9c0-9a4a-4d23-8168-c069adb8a087.png)
 
-In the **index.js** and **app.js** files for our project, uncomment the following two lines '**import awsExports from './aws-exports';**' and '**Amplify.configure(awsExports);**' **save all changes**. This will import the aws_exports.js for our app to use.
+In the **index.js** and **app.js** files for our project, uncomment the following two lines 'import awsExports from './aws-exports';' and 'Amplify.configure(awsExports);', **save all changes**. This will import the aws_exports.js for our app to use.
 
 ![image](https://user-images.githubusercontent.com/80980080/167768614-62788320-d50c-4f36-b4d1-e6416a3f6e1d.png)
 
