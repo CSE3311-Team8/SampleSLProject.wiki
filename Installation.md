@@ -10,7 +10,7 @@ To clone  this project, head to the [SampleSLProject](https://github.com/CSE3311
 
 Choose your preferred method for cloning. For detailed instruction on how to clone a project from a GitHub repository, see their documentation [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
 
-In these instructions we will use VS Code. Open VS Code and head to the version control tab. Copy the project's url and paste in the 'Clone from URL' input field. Click on 'Clone Repository'.
+In these instructions we will use VS Code. Open VS Code and head to the version control tab. Copy the project's url and paste in the 'Clone from URL' input field and press enter.
 
 ![image](https://user-images.githubusercontent.com/80980080/167756783-0e780683-4e6d-42e6-95d9-d2f633448170.png)
 
