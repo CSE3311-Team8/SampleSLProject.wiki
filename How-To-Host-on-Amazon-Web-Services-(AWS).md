@@ -130,7 +130,7 @@ An error will occur while building local resources because of the format in the 
 ![image](https://user-images.githubusercontent.com/80980080/167149607-3765a909-9b0f-4122-af4b-7fa5f954bc7f.png)
 
 
-The new code in 'aws-exports.js' contains the boiler plate for connecting with our new api. Fill the fields for "aws_appsync_graphqlEndpoint" and "aws_appsync_apiKey" with the endpoint and API key you were given after publishing website. Save all changes and return to terminal.
+The new code in 'aws-exports.js' contains the boiler plate for connecting with our new api. Fill in the correct information for "aws_appsync_graphqlEndpoint" and "aws_appsync_apiKey" with the endpoint and API key you were given after publishing website. Save all changes and return to terminal.
 
 ![image](https://user-images.githubusercontent.com/80980080/166965911-c883b9c0-9a4a-4d23-8168-c069adb8a087.png)
 
